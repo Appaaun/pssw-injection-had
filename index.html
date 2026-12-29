@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>การบริหารยาฉีด และ High Alert Drugs</title>
+<meta name="claude:search" content="Thai-language drug lookup chatbot for injectable drug administration and high alert drugs. Type a drug name in Thai or English and the diluent, preparation, rate, dose, stability, renal, pregnancy, monitoring and when to call the doctor appear at once, with the source page image. Assistant-style layout: light sidebar with recent questions, a centred question box and topic buttons, an all-white look. Also: IV drug guide, HAD chatbot, injection handbook.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400..700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#16191d;--mute:#555d66;--line:#e1e4e8;--deep:#16191d;--soft:#f4f5f6;--side:#fff;--act:#0a5f58;--warn:#fff7e8;--wline:#955200}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}[hidden]{display:none!important}
+body{margin:0;background:var(--side);color:var(--ink);font:16px/1.6 "Google Sans","Noto Sans Thai",Thonburi,"Leelawadee UI",sans-serif;display:grid;grid-template-columns:272px minmax(0,1fr);overflow:hidden}
+body.shut{grid-template-columns:0 minmax(0,1fr)}
+button,input{font:inherit;color:inherit}button{cursor:pointer}
+.ic{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+:focus-visible{outline:3px solid #e07a00;outline-offset:2px}
+h1,h2,h3,p,ul{margin:0;padding:0}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:900px){body,body.shut{grid-template-columns:minmax(0,1fr)}}
+</style></head><body class="home">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="logo" viewBox="0 0 40 40"><rect width="40" height="40" rx="11" fill="#0a5f58"/><g transform="translate(-2.6 -.4)"><path d="M17 33V15.5l-4.6 3.1-2.6-4.1L18.2 8H23v25z" fill="#fff"/><path d="M27 20.5h3v-3h4v3h3v4h-3v3h-4v-3h-3z" fill="#7fe0cf"/></g></symbol><symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H10l-5 4v-4H4z"/></symbol><symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4 2.5 20h19zM12 10v4M12 17v.5"/></symbol><symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.5M3.5 12h.5M3.5 18h.5"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8.5 12l2.5 2.5 4.5-5"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></symbol><symbol id="i-side" viewBox="0 0 24 24"><path d="M5 5v14M19 6l-6 6 6 6"/></symbol><symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol><symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11z"/></symbol><symbol id="i-beaker" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M7.5 15h9"/></symbol><symbol id="i-time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></symbol><symbol id="i-cold" viewBox="0 0 24 24"><path d="M12 3v18M4 7.5l16 9M20 7.5l-16 9"/></symbol><symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 17V11a6 6 0 0 1 12 0v6l1.5 2h-15zM10 21h4"/></symbol><symbol id="i-table" viewBox="0 0 24 24"><path d="M4 5h16v14H4zM4 10h16M10 5v14"/></symbol></svg>
+<style>
+aside{display:flex;flex-direction:column;height:100%;overflow:hidden;background:var(--side)}
+.shut aside{visibility:hidden}
+.logo{display:flex;gap:9px;align-items:center;line-height:1;color:var(--ink);white-space:nowrap}.logo svg{width:36px;height:36px;flex:none}.logo b{font-size:23px;font-weight:700}.logo i{font-style:normal;font-size:23px;font-weight:500;color:var(--act)}.big{justify-content:center;margin-bottom:22px}.big svg{width:52px;height:52px}.big b,.big i{font-size:32px}
+.brand .logo{margin-bottom:12px}.brand{padding:18px 16px 14px;font-size:15px;font-weight:600;line-height:1.3;color:var(--ink)}.brand small{display:block;font-size:14px;font-weight:400;color:var(--mute)}
+.nav{display:grid;gap:2px;padding:0 8px}
+.nav button,#recent button{display:flex;gap:16px;align-items:center;width:100%;min-height:44px;padding:6px 12px;border:0;border-radius:8px;background:none;text-align:left;line-height:1.3}
+.nav .ic{color:var(--mute)}.nav button:hover,#recent button:hover{background:var(--soft)}.nav [aria-current=true]{background:var(--soft)}
+#new{font-weight:600;margin-top:10px}
+.find{display:flex;gap:16px;align-items:center;padding:0 12px;min-height:44px;color:var(--mute)}.find input{flex:1;height:44px;border:0;background:none;color:var(--ink);outline-offset:-2px}
+.lab{display:flex;justify-content:space-between;align-items:center;padding:10px 20px 2px;font-size:15px;font-weight:600;color:var(--mute)}#wipe{border:0;background:none;min-height:36px;font-size:14px;color:var(--mute);text-decoration:underline;text-underline-offset:3px}
+#recent{flex:1;overflow-y:auto;padding:0 8px 16px}#recent button{min-height:42px;font-size:15px}#recent span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#recent p{padding:4px 12px;font-size:15px;color:var(--mute)}
+#shade{display:none}
+@media(max-width:900px){aside,.shut aside{visibility:visible;position:fixed;inset:0 auto 0 0;width:min(300px,84vw);z-index:5;display:none;box-shadow:0 0 30px #0005}.on aside{display:flex}.on #shade{display:block;position:fixed;inset:0;z-index:4;background:#0007;border:0}}
+</style>
+<aside id="side"><p class="brand"><span class="logo"><svg aria-hidden="true"><use href="#logo"/></svg><b>PSSW</b><i>ONE APP</i></span>การบริหารยาฉีด และ High Alert Drugs<small>โรงพยาบาลโพธิ์ศรีสุวรรณ</small></p>
+<nav class="nav" aria-label="เมนู"><button type="button" id="home" aria-current="true"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>ถามข้อมูลยา</button><button type="button" data-q="ยาเสี่ยงสูงทั้งหมด"><svg class="ic" aria-hidden="true"><use href="#i-alert"/></svg>ยาเสี่ยงสูง</button><button type="button" data-q="รายชื่อยาทั้งหมด"><svg class="ic" aria-hidden="true"><use href="#i-list"/></svg>รายชื่อยา</button><button type="button" data-q="จุดที่ต้องทวนสอบ"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>จุดที่ต้องทวนสอบ</button>
+<button type="button" id="new"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg>ถามใหม่</button></nav>
+<label class="find" style="margin:0 8px"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg><input id="filter" type="search" placeholder="ค้นคำถามเดิม" aria-label="ค้นคำถามเดิม" autocomplete="off"></label>
+<p class="lab">ล่าสุด<button type="button" id="wipe">ล้าง</button></p><div id="recent"></div></aside><button type="button" id="shade" aria-label="ปิดเมนู"></button>
+<style>
+main{display:flex;flex-direction:column;height:100%;overflow:hidden;background:var(--bg)}
+@media(min-width:901px){main{height:calc(100% - 10px);margin-top:10px;border:1px solid var(--line);border-width:1px 0 0 1px;border-radius:16px 0 0 0}.shut main{border-left:0;border-radius:0}}
+main>header{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:12px clamp(12px,2vw,24px)}
+#menu{display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:8px;background:none;color:var(--act)}#menu:hover{background:var(--soft)}.shut #menu .ic{transform:scaleX(-1)}
+.seg{display:flex;padding:3px;border-radius:24px;background:var(--soft);border:1px solid var(--line)}.seg button{border:0;background:none;border-radius:20px;min-height:40px;padding:0 16px;font-size:15px;font-weight:500;color:var(--mute)}.seg [aria-pressed=true]{background:var(--bg);color:var(--act);font-weight:600;box-shadow:0 1px 3px #0003}
+.tool{border:1px solid var(--line);background:var(--bg);border-radius:8px;min-height:44px;padding:0 12px;font-size:15px;flex:none}
+#log{flex:1;overflow-y:auto;padding:8px clamp(16px,3vw,32px) 28px}#log>*{max-width:820px;margin-inline:auto}
+.home #log{display:none}.home main{overflow-y:auto}
+#hi h1{font-size:clamp(24px,3.2vw,32px);line-height:1.3;font-weight:700}#hi{display:none;text-align:center;margin:auto 16px 28px;padding-top:24px}.home #hi{display:block}
+.me{display:flex;justify-content:flex-end;margin-block:20px 12px;scroll-margin-top:8px}.me span{background:var(--soft);padding:9px 16px;border-radius:18px 18px 4px 18px;max-width:85%;overflow-wrap:anywhere}
+.say{margin-block:0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);color:var(--act);background:var(--bg);border-radius:24px;min-height:44px;padding:4px 16px;font-size:15px;text-align:left;line-height:1.3}.chip .ic{width:20px;height:20px}
+.chip:hover{background:var(--soft)}.chip[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}
+.fill{background:var(--soft);border-color:transparent;color:var(--ink)}
+.rack{display:flex;flex-wrap:wrap;gap:8px;padding:4px 16px 18px}.cls{flex-basis:100%;font-size:15px;color:var(--mute);margin-top:8px;line-height:1.3}
+.tag{display:inline-flex;gap:9px;align-items:center;border:1px solid var(--line);background:#fff;border-radius:8px;color:var(--ink);min-height:44px;padding:6px 12px;font-weight:600;font-size:15px;line-height:1.25;text-align:left}.tag:hover{background:var(--soft)}.tag::before,.head.g::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--k);flex:none;box-shadow:inset 0 0 0 1px #0002}
+.az{columns:240px;column-gap:20px;padding:8px 16px 16px}.az button{display:flex;justify-content:space-between;gap:8px;align-items:center;width:100%;min-height:42px;border:0;background:none;text-align:left;line-height:1.3;padding:4px 6px;border-radius:6px;break-inside:avoid}.az button:hover{background:var(--soft)}
+.had{flex:none;font-size:13px;font-weight:600;line-height:1;padding:5px 7px;border-radius:4px;background:#c4201a;color:#fff}
+</style>
+<main><header><button type="button" id="menu" aria-label="เปิดหรือปิดเมนู"><svg class="ic" aria-hidden="true"><use href="#i-side"/></svg></button><div class="seg" role="group" aria-label="ความละเอียดของคำตอบ"><button type="button" id="brief" aria-pressed="false">ย่อ</button><button type="button" id="whole" aria-pressed="true">ครบ</button></div></header>
+<div id="hi"><span class="logo big"><svg aria-hidden="true"><use href="#logo"/></svg><b>PSSW</b><i>ONE APP</i></span><h1>การบริหารยาฉีด<br>และ High Alert Drugs</h1></div><div id="log" aria-live="polite"></div>
+<style>
+.card{border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-bottom:14px}
+.head{padding:12px 16px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center}
+.head h3{font-size:22px;line-height:1.25;font-weight:700}.head p{flex-basis:100%;font-size:14px;line-height:1.4}
+.warn{background:var(--warn);padding:10px 16px;border-bottom:1px solid var(--line)}.warn b{color:var(--wline)}.warn li{margin:4px 0 4px 18px}
+.src{padding:12px 16px 4px}.src+.src{border-top:6px solid var(--soft)}
+.src>h4{margin:0 0 6px;font-size:15px;font-weight:600;color:var(--act);display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+.sub{font-size:14px;color:var(--mute);margin-bottom:6px}
+.row{display:grid;grid-template-columns:132px minmax(0,1fr);gap:4px 14px;padding:9px 0;border-top:1px solid var(--line)}
+.row>b{font-weight:600;font-size:15px;color:var(--mute)}
+.row p{overflow-wrap:anywhere}.row p.b{padding-left:14px;text-indent:-14px}.row p.i{padding-left:14px}.row p.h{font-weight:600;margin-top:4px}
+details{border-top:1px solid var(--line)}summary{min-height:44px;padding:9px 0;font-weight:600;font-size:15px;cursor:pointer;color:var(--act)}details .row{border:0;padding-top:0}
+.pg{border:0;background:var(--soft);color:var(--act);border-radius:6px;min-height:32px;padding:2px 10px;font-size:14px;text-decoration:underline;text-underline-offset:3px;font-weight:500}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 16px;border-bottom:1px solid var(--line)}.tabs .pg{min-height:40px}.wl{padding-left:18px}
+.foot{padding:4px 16px 14px}
+.hit{border-top:1px solid var(--line);padding:10px 0}.hit>button:first-child{border:0;background:none;padding:0;font-weight:600;color:var(--act);min-height:32px;text-align:left}
+.none{color:var(--mute)}
+@media(max-width:620px){.row{grid-template-columns:minmax(0,1fr)}.pg{min-height:40px}}
+.src:first-of-type{border-top:0}
+.more{display:none}.brief .full .opt{display:none}.brief .full .more{display:block}
+#ask{width:100%;padding:0 clamp(16px,3vw,32px) 12px}#ask>*{max-width:820px;margin-inline:auto}.home #ask{padding-bottom:0}
+.box{position:relative;border:1px solid var(--line);border-radius:18px;padding:6px 8px 8px;background:var(--bg);box-shadow:0 4px 18px #0000000f}.box:focus-within{border-color:var(--act)}
+#q{display:block;width:100%;height:50px;border:0;outline:0;background:none;padding:0 12px;font-size:18px}#q::placeholder{color:var(--mute)}
+.bar{display:flex;gap:8px;align-items:center;justify-content:space-between}
+.rnd{display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:50%;background:none;color:var(--act)}.rnd:hover{background:var(--soft)}#send{background:var(--deep);color:#fff}
+#pick{flex:1;font-size:15px;color:var(--act);font-weight:500}
+#sug{position:absolute;left:0;right:0;bottom:calc(100% + 6px);z-index:3;display:grid;padding:6px;border:1px solid var(--line);border-radius:14px;background:var(--bg);box-shadow:0 8px 28px #0003;max-height:320px;overflow-y:auto}#sug:empty{display:none}.home #sug{bottom:auto;top:calc(100% + 6px)}
+#sug button{display:flex;gap:12px;align-items:center;min-height:44px;border:0;border-radius:8px;background:none;padding:4px 12px;text-align:left}#sug button:hover,#sug button:focus-visible{background:var(--soft)}
+#below{display:none}.home #below{display:block;padding:12px 16px 0}#below .chips{justify-content:center;max-width:820px;margin-inline:auto}#below .chips+.chips{margin-top:18px}
+.fine{font-size:13px;line-height:1.45;color:var(--mute);margin-top:8px;text-align:center;padding-inline:16px}.home .fine{margin:auto auto 0;padding:28px 16px 14px;max-width:760px}main>.fine{padding-bottom:10px}
+dialog{border:0;padding:0;width:min(1100px,96vw);height:94vh;border-radius:10px;background:var(--bg);color:var(--ink);overflow:hidden}dialog::backdrop{background:#000a}
+dialog[open]{display:flex;flex-direction:column}
+.dh{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px 12px;border-bottom:1px solid var(--line)}.dh b{flex:1;font-weight:600;font-size:15px;line-height:1.3}
+#view{flex:1;overflow:auto;background:#777}#img{display:block;width:100%;margin:auto}#img.z{width:200%;max-width:none}
+@media(max-width:620px){.dh b{flex-basis:100%}}
+</style>
+<form id="ask"><div class="box"><input id="q" type="text" enterkeyhint="send" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="พิมพ์ชื่อยา หรือพิมพ์ / เพื่อเลือกหัวข้อ" aria-label="พิมพ์ชื่อยาหรือคำถาม"><div class="bar"><button type="button" class="rnd" id="plus" aria-label="เลือกหัวข้อ"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></button><span id="pick"></span><button class="rnd" id="send" aria-label="ถาม"><svg class="ic" aria-hidden="true"><use href="#i-up"/></svg></button></div><div id="sug"></div></div></form>
+<div id="below"><div class="chips" id="tools"></div><div class="chips" id="tries"></div></div>
+<p class="fine">อ้างอิง: แนวทางการบริหารยาฉีด (2025), High Alert Drug ปี 2568, HAD Card และแบบเฝ้าระวังการใช้ยา รพ.โพธิ์ศรีสุวรรณ ทวนกับหน้าต้นฉบับและคำสั่งแพทย์ก่อนให้ยา</p></main>
+<dialog id="dlg" aria-label="หน้าต้นฉบับ"><div class="dh"><b id="cap"></b><button class="tool" id="prev" type="button">ก่อนหน้า</button><button class="tool" id="next" type="button">ถัดไป</button><button class="tool" id="zoom" type="button">ขยาย</button><button class="tool" id="shut" type="button">ปิด</button></div><div id="view"><img id="img" alt=""></div></dialog>
+<script src="app.js"></script>
+</body></html>
