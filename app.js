@@ -196,7 +196,7 @@ async function start(s){
  try{const r=await fetch('drugs.json');if(!r.ok)throw r.status;D=await r.json()}catch(e){$('log').insertAdjacentHTML('beforeend',say('โหลดข้อมูลยาไม่สำเร็จ ลองเปิดหน้านี้ใหม่'));return}
  build();
  $('tools').innerHTML=TOOLS.map((t,i)=>`<button type="button" class="chip" aria-pressed="false" data-tool="${i}">${ico(t[2])}${t[0]}</button>`).join('');
- $('tries').innerHTML=['vancomycin ให้นานกี่นาที','นอร์เอพิ ผสมอะไรได้','ยาอะไรห้ามแช่ตู้เย็นบ้าง','dopamine แจ้งแพทย์เมื่อไร'].map(q=>`<button type="button" class="chip fill" data-q="${q}">${q}</button>`).join('');
+ $('tries').innerHTML=['vancomycin ให้นานกี่นาที','norepinephrine ผสมอะไรได้','ยาอะไรห้ามแช่ตู้เย็นบ้าง','dopamine แจ้งแพทย์เมื่อไร'].map(q=>`<button type="button" class="chip fill" data-q="${q}">${q}</button>`).join('');
  (s.qs||[]).forEach(q=>ask(q,1));if(s.v)$('q').value=s.v;
  if(!(s.qs||[]).length&&matchMedia('(min-width:900px)').matches)$('q').focus();
 }
